@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulários</title>
+</head>
+
+<body>
+
+    <main>
+
+        <!-- form - é o container principal do formulário -->
+        <!-- action é o atributo que define o destino para onde os dados do formulário serão enviados -->
+        <form action="">
+            <fieldset>
+                <legend>Preencha os campos abaixo</legend>
+
+
+                <div>
+                    <!-- label (etiqueta,rótulo,selo) define um rótulo/etiqueta para vários elementos: -->
+                    <label for="nome">Nome:</label>
+                    <!-- INPUT (entrada) é a tag mais importante do formulário. Ela especifica um campo de entrada onde o usuário pode inserir dados. -->
+                    <!--name: o nome dado ao input.  -->
+                    <!--id: a identificação do input.  -->
+                    <!--placeholder: o texto exibido dentro do input para o usuário  -->
+                    <input type="text" name="nome" id="nome" />
+                </div>
+
+                <div>
+
+                    <label for="email">E-mail:</label>
+                    <input type="email" name="email" id="email" placeholder="exemplo@email.com">
+                </div>
+                <div>
+                    <label for="senha">Senha:</label>
+                    <input type="password" name="senha" id="senha">
+                </div>
+                <div>
+                    <label for="data">Data de Nascimento:</label>
+                    <input type="date" name="data" id="data">
+                </div>
+                <div>
+                    <label for="nomeDaMae">Nome da Mãe:</label>
+                    <input type="text" name="nomeDaMae" id="nomeDaMae">
+                </div>
+
+                <div>
+                    <label for="estado">Estado:</label>
+
+                    <select name="estado" id="estado">
+                        <option value="AC">AC</option>
+                        <option value="RJ">RJ</option>
+                        <option value="SP">SP</option>
+                        <option value="ES">ES</option>
+
+                    </select>
+
+                </div>
+                <div>
+                    <label for="tamanho">Tamanho da roupa:</label>
+                    <select name="tamanho" id="tamanho">
+                        <option value="p">P</option>
+                        <option value="m">M</option>
+                        <option value="g">G</option>
+                        <option value="gg">GG</option>
+                    </select>
+                </div>
+
+            </fieldset>
+            <fieldset>
+                <input type="checkbox"  name="" id="">
+                <label for="">Quero receber novidades no E-mail</label>
+
+                <input type="checkbox" name="" id="">
+                <label for="">Estou ciente dos dados cadastrados</label>
+
+                <legend>monte seu açaí</legend>
+
+                <input type="checkbox" name="" id="">
+
+            </fieldset>
+
+            <div>
+                <input type="checkbox"name="camera" id="camera">
+                <label for="=camera">ligar a camera </label>
+    
+            </div>
+            <div>
+                <input type="checkbox" name= "microfone" id="microfone">
+                <label for="=microfone"> ligar microfone </label>
+            
+            </div>    
+            
+
+        </form>
+
+
+    </main>
+
+</body>
+
+</html>
